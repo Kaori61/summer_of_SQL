@@ -2,7 +2,7 @@
 
 This repository documents my SQL learning journey, including practice exercises, queries, and projects.
 
-## Skills Practised
+## Skills used
 - SQL fundamentals
 - SELECT, WHERE, ORDER BY
 - GROUP BY and aggregate functions
